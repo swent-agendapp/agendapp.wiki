@@ -1,9 +1,9 @@
-Agendapp
+# Agendapp
 
-Welcome to the Agendapp Wiki!
+## Welcome to the Agendapp Wiki!
 This space contains all the documentation related to the development, testing, and contribution guidelines of the project.
 
-Branch Naming Convention
+## Branch Naming Convention
 To keep the repository organized, please follow this naming pattern when creating new branches:
 Type | Convention | Example
 -- | -- | --
