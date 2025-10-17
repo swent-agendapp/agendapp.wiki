@@ -3,6 +3,9 @@
 ## Welcome to the Agendapp Wiki!
 This space contains all the documentation related to the development, testing, and contribution guidelines of the project.
 
+## Figma
+[Our design mock-up is available on our Figma page.](https://www.figma.com/design/fQynSC0tap9GvBBKead1V7/MainActivity?node-id=0-1&t=JWbtI56oaDiehVl6-1)
+
 ## Branch Naming Convention
 To keep the repository organized, please follow this naming pattern when creating new branches:
 Type | Convention | Example
