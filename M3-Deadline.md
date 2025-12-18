@@ -9,3 +9,4 @@ For the M3 milestone, we focused on polishing the application and ensuring featu
 
 This milestone represents the completion of a robust, user-friendly application. 🎉 Congratulations to the entire team for the strong teamwork, dedication, and quality of work achieved in this final milestone!
 
+[The Stable APK for the M3](https://github.com/swent-agendapp/agendapp/actions/runs/20324235283)
