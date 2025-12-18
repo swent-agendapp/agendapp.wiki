@@ -19,6 +19,9 @@ This milestone represents the completion of a robust, user-friendly application.
 <img width="318" height="651" alt="image" src="https://github.com/user-attachments/assets/472d0e77-8fb3-437a-b173-60d63d6384e6" />
 <img width="318" height="651" alt="image" src="https://github.com/user-attachments/assets/493af8f0-d65d-4962-ad63-7518ab70992c" />
 <img width="318" height="651" alt="image" src="https://github.com/user-attachments/assets/384a6b1f-fba7-4cda-b1e1-1a07c5948957" />
+<img width="318" height="651" alt="image" src="https://github.com/user-attachments/assets/607bacb3-00a7-416e-abc1-5ed4cebc5b58" />
+<img width="318" height="651" alt="image" src="https://github.com/user-attachments/assets/9860530a-db2d-4a5a-ad10-6105b626e6c1" />
+
 
 
 
